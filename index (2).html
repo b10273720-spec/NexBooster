@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nex Booster | امکانات و نصب از بله</title>
+<meta name="description" content="همه‌ی قابلیت‌های Nex Booster به‌صورت دقیق: مانیتور زنده، بهینه‌سازی CPU و RAM، شبکه، گیم لانچر و ابزارها. نصب از کانال بله.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#080a11;--panel:#0e121c;--line:#1d2438;--text:#e9edfa;--muted:#8a94b4;--cyan:#19e3ff;--violet:#8b5cff;--magenta:#ff3fa4;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg);color:var(--text);
+  font:400 17px/1.95 "Vazirmatn",Tahoma,"Segoe UI",sans-serif;
+  background-image:radial-gradient(900px 440px at 50% -80px,#2a1a5c66,transparent),
+                   radial-gradient(600px 320px at 95% 30%,#0b3a4a33,transparent);
+  background-repeat:no-repeat;
+}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:840px;margin:0 auto;padding:0 24px}
+.latin{font-family:"Bahnschrift","Segoe UI",system-ui,sans-serif;direction:ltr;unicode-bidi:isolate}
+
+.btn{display:inline-block;padding:14px 36px;border-radius:12px;font-weight:700;font-size:18px;color:#fff;
+  background:linear-gradient(90deg,#7c5cff,#c247ff);border:1px solid #9b7bff;
+  box-shadow:0 12px 40px -12px #8b5cffaa;transition:.15s}
+.btn:hover{filter:brightness(1.13);transform:translateY(-1px)}
+.btn:focus-visible,a:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+
+header{text-align:center;padding:72px 0 40px}
+h1{font-size:clamp(40px,10vw,62px);line-height:1.2;font-weight:700;letter-spacing:.04em}
+h1 span{background:linear-gradient(90deg,var(--cyan),var(--violet) 55%,var(--magenta));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);margin:14px auto 28px;font-size:18px;max-width:560px}
+.small{margin-top:14px;color:#6b7596;font-size:14px}
+
+.toc{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:center;margin:10px 0 0;padding:18px 0;
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);color:var(--muted);font-size:15px}
+.toc a:hover{color:#fff}
+
+.group{padding-top:64px}
+.group>h2{font-size:clamp(24px,4vw,30px);line-height:1.5;font-weight:700}
+.group>p{color:var(--muted);margin-top:2px;font-size:16px}
+.f{display:grid;grid-template-columns:210px 1fr;gap:6px 34px;padding:24px 0;border-top:1px solid var(--line)}
+.group>h2+p+.f,.group>h2+.f{margin-top:22px}
+.f h3{font-size:18px;font-weight:700;line-height:1.7;color:#fff}
+.f h3 small{display:block;font:400 13px/1.6 "Bahnschrift","Segoe UI",sans-serif;direction:ltr;text-align:right;color:var(--cyan);letter-spacing:.04em}
+.f p{color:#bcc5e0;font-size:16px}
+.f p+p{margin-top:8px}
+.f .tip{color:var(--muted);font-size:14.5px}
+.f .tip b{color:var(--magenta);font-weight:500}
+code{direction:ltr;unicode-bidi:isolate;display:inline-block;background:#121726;border:1px solid var(--line);border-radius:6px;padding:0 7px;font:13.5px/1.7 Consolas,"Cascadia Mono",monospace;color:#bfe9ff}
+
+.end{margin-top:72px;padding:52px 0 64px;border-top:1px solid var(--line);text-align:center}
+.end h2{font-size:28px;line-height:1.5;margin-bottom:6px}
+.end p{color:var(--muted);margin-bottom:24px}
+
+@media(max-width:720px){
+  .f{grid-template-columns:1fr;gap:4px}
+  .f h3 small{text-align:right}
+  .group{padding-top:52px}
+  header{padding-top:52px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1 class="latin"><span>Nex Booster</span></h1>
+  <p class="lead">مرکز کنترل گیمینگ برای ویندوز: مانیتور، بهینه‌سازی و گیم لانچر در یک پنجره.</p>
+  <a class="btn" href="https://ble.ir/join/4Z3wCiFcFF" rel="noopener">ورود و نصب از بله</a>
+  <p class="small">فایل برنامه داخل کانال بله است &nbsp;·&nbsp; ویندوز ۱۰ و ۱۱</p>
+</header>
+
+<nav class="toc" aria-label="فهرست">
+  <a href="#monitor">مانیتور و بوست</a>
+  <a href="#optimize">بهینه‌سازی</a>
+  <a href="#network">شبکه</a>
+  <a href="#launcher">گیم لانچر</a>
+  <a href="#tools">ابزارها</a>
+  <a href="#notes">نکات مهم</a>
+</nav>
+
+<section class="group" id="monitor">
+  <h2>مانیتور و بوست</h2>
+  <p>داشبورد: وضعیت سیستم را ببین و با یک دکمه برای بازی آماده‌اش کن.</p>
+
+  <article class="f">
+    <h3>مانیتور زنده<small>Live monitor</small></h3>
+    <div>
+      <p>سه گیج متحرک، درصد مصرف CPU و GPU و RAM را هر یک ثانیه نشان می‌دهند. زیر هر گیج جزئیات هست: تعداد هسته و رشته‌های CPU، دمای GPU و حافظه‌ی VRAM، و مقدار RAM مصرف‌شده از کل.</p>
+      <p>کنار گیج‌ها سرعت دانلود و آپلود اینترنت و درصد پر بودن درایو سیستم دیده می‌شود. نمودار پایین، مصرف سه بخش را در ۹۰ ثانیه‌ی اخیر نشان می‌دهد تا افت و خیز هنگام بازی را ببینی.</p>
+      <p class="tip"><b>توجه:</b> دما و VRAM فقط برای کارت‌های NVIDIA نمایش داده می‌شود. برای AMD و Intel فقط درصد مصرف GPU هست. دمای CPU را ویندوز مستقیم نمی‌دهد؛ اگر برنامه‌ی رایگان LibreHardwareMonitor در پس‌زمینه باز باشد، Nex Booster دما را از آن می‌خواند.</p>
+    </div>
+  </article>
+
+  <article class="f">
+    <h3>Game Boost<small>One-click boost</small></h3>
+    <div>
+      <p>یک دکمه‌ی بزرگ در داشبورد که چهار کار را با هم انجام می‌دهد: Power Plan مخصوص بازی می‌سازد و فعال می‌کند، Game Mode ویندوز را روشن می‌کند، RAM پردازش‌ها را سبک می‌کند و اولویت برنامه‌های پس‌زمینه‌ی پرمصرف را پایین می‌آورد.</p>
+      <p>وقتی فعال است، دکمه سبز می‌شود. با کلیک دوباره، اولویت‌ها و Power Plan قبلی برمی‌گردند.</p>
+      <p class="tip"><b>توجه:</b> ساخت Power Plan به اجرای برنامه با Administrator نیاز دارد. بدون آن، بقیه‌ی مراحل بوست انجام می‌شود و برنامه می‌گوید کدام مرحله رد شده.</p>
+    </div>
+  </article>
+</section>
+
+<section class="group" id="optimize">
+  <h2>بهینه‌سازی</h2>
+  <p>صفحه‌ی Optimizer: هر کار یک کارت جدا دارد.</p>
+
+  <article class="f">
+    <h3>بهینه‌سازی CPU<small>CPU optimizer</small></h3>
+    <div>
+      <p>سه دکمه دارد. Analyze ده پردازش پرمصرف را فهرست می‌کند. Optimize اولویت برنامه‌های پس‌زمینه‌ای را که CPU زیادی می‌گیرند به Below Normal می‌برد تا CPU برای بازی آزادتر باشد. Restore اولویت‌ها را به حالت اول برمی‌گرداند.</p>
+      <p>هیچ برنامه‌ای بسته نمی‌شود. بخش‌های حیاتی ویندوز، OBS و سرویس‌های آنتی‌چیت اصلاً دست‌نمی‌خورند.</p>
+    </div>
+  </article>
+
+  <article class="f">
+    <h3>بهینه‌سازی RAM<small>RAM optimizer</small></h3>
+    <div>
+      <p>از ویندوز می‌خواهد صفحات بلااستفاده‌ی همه‌ی پردازش‌ها را از RAM فعال به لیست Standby ببرد. نتیجه این است که RAM آزاد بیشتری داری. بعد از اجرا، مقدار RAM آزادشده و RAM در دسترس نمایش داده می‌شود.</p>
+      <p class="tip"><b>توجه:</b> هیچ برنامه‌ای بسته نمی‌شود و اگر برنامه‌ای دوباره به صفحه‌ای نیاز داشته باشد، ویندوز آن را برمی‌گرداند. اثر آن موقتی است و برای شروع بازی بیشتر کاربرد دارد.</p>
+    </div>
+  </article>
+
+  <article class="f">
+    <h3>بهینه‌سازی CPU و RAM با هم<small>Optimize now</small></h3>
+    <div>
+      <p>کارت بالای صفحه، دو کار بالا را پشت سر هم انجام می‌دهد. اگر وقت یا حوصله‌ی انتخاب نداری، همین کافی است.</p>
+    </div>
+  </article>
+
+  <article class="f">
+    <h3>پاک‌سازی فایل‌های Temp<small>Temp cleaner</small></h3>
+    <div>
+      <p>پوشه‌ی TEMP کاربر و پوشه‌ی Windows\Temp را پاک می‌کند و پوشه‌های خالی باقی‌مانده را هم برمی‌دارد. با دکمه‌ی Scan اول می‌بینی چه تعداد فایل و چه حجمی قابل حذف است و بعد تصمیم می‌گیری.</p>
+      <p class="tip"><b>ایمنی:</b> فایل‌های ساخته‌شده در یک ساعت اخیر و فایل‌های در حال استفاده دست‌نمی‌خورند تا نصب‌کننده‌ها یا برنامه‌های باز خراب نشوند. برای پاک‌کردن کامل Windows\Temp برنامه باید با Administrator اجرا شود.</p>
+    </div>
+  </article>
+
+  <article class="f">
+    <h3>Power Plan مخصوص بازی<small>Gaming power plan</small></h3>
+    <div>
+      <p>یک Power Plan جدید با نام Nex Booster Performance می‌سازد. اگر ویندوز Ultimate Performance را داشته باشد از آن استفاده می‌کند، وگرنه High Performance. حداقل و حداکثر توان پردازنده روی ۱۰۰٪ تنظیم می‌شود تا CPU هنگام بازی کند نشود.</p>
+      <p>دکمه‌ی Restore برنامه‌ی قبلی را فعال می‌کند و برنامه‌ی ساخته‌شده را حذف می‌کند. نیاز به Administrator دارد.</p>
+    </div>
+  </article>
+</section>
+
+<section class="group" id="network">
+  <h2>شبکه</h2>
+  <p>صفحه‌ی Network: برای کاهش تأخیر در بازی آنلاین.</p>
+
+  <article class="f">
+    <h3>تغییر DNS<small>DNS provider</small></h3>
+    <div>
+      <p>یکی از سه سرویس Cloudflare، Google یا Quad9 را انتخاب می‌کنی و DNS همه‌ی اتصال‌های فعال تغییر می‌کند. تنظیمات اصلی خودت قبل از تغییر ذخیره می‌شود و با Restore DNS دقیقاً همان‌ها برمی‌گردند.</p>
+    </div>
+  </article>
+
+  <article class="f">
+    <h3>تست Ping<small>Ping test</small></h3>
+    <div>
+      <p>زمان پاسخ سه سرور DNS (Cloudflare، Google، Quad9) را از اینترنت تو می‌سنجد و سریع‌ترین را معرفی می‌کند. با آن می‌فهمی کدام DNS برای تو مناسب‌تر است.</p>
+      <p class="tip"><b>توجه:</b> این عدد زمان پاسخ سرور DNS است و تخمینی به حساب می‌آید، نه پینگ مستقیم بازی.</p>
+    </div>
+  </article>
+
+  <article class="f">
+    <h3>Network Boost<small>Network tweaks</small></h3>
+    <div>
+      <p>ویندوز به‌طور پیش‌فرض بخشی از پهنای باند را برای پخش چندرسانه‌ای محدود می‌کند. این دکمه Network Throttling را خاموش می‌کند، SystemResponsiveness را روی صفر می‌گذارد و DNS Cache را پاک می‌کند.</p>
+      <p>مقدارهای قبلی ذخیره می‌شوند و Restore آن‌ها را برمی‌گرداند. بعد از اعمال، یک‌بار ریستارت کن. دکمه‌ی Flush DNS هم جدا هست.</p>
+    </div>
+  </article>
+</section>
+
+<section class="group" id="launcher">
+  <h2>گیم لانچر</h2>
+  <p>بازی را یک‌بار اضافه کن؛ هر بازی تنظیمات مخصوص خودش را دارد و ذخیره می‌شود.</p>
+
+  <article class="f">
+    <h3>لیست بازی‌ها<small>Game library</small></h3>
+    <div>
+      <p>با Add game فایل exe بازی را انتخاب می‌کنی. بازی با آیکن خودش در لیست می‌آید. دو بار کلیک روی بازی آن را اجرا می‌کند. وضعیت «Running» نشان می‌دهد بازی همین حالا باز است. Open folder پوشه‌ی بازی را باز می‌کند و Remove آن را از لیست برمی‌دارد.</p>
+    </div>
+  </article>
+
+  <article class="f">
+    <h3>Game Mode برای هر بازی<small>Per-game boost</small></h3>
+    <div>
+      <p>اگر برای یک بازی روشنش کنی، با زدن PLAY ابتدا بوست اجرا می‌شود (Power Plan، RAM، اولویت پس‌زمینه) و بعد بازی باز می‌شود. وقتی بازی را ببندی، برنامه خودش همه‌چیز را به حالت قبل برمی‌گرداند و لازم نیست کاری بکنی.</p>
+    </div>
+  </article>
+
+  <article class="f">
+    <h3>اولویت CPU<small>CPU priority</small></h3>
+    <div>
+      <p>می‌توانی اولویت پردازش بازی را روی Below Normal، Normal، Above Normal یا High بگذاری. با گزینه‌ی Apply at launch، اولویت چند ثانیه بعد از اجرای بازی خودکار اعمال می‌شود (دو بار، چون بعضی لانچرها پردازش اصلی را دیرتر می‌سازند). دکمه‌ی Apply now آن را همان لحظه روی بازی در حال اجرا اعمال می‌کند.</p>
+      <p class="tip"><b>توجه:</b> گزینه‌ی Realtime عمداً وجود ندارد، چون می‌تواند سیستم را قفل کند.</p>
+    </div>
+  </article>
+
+  <article class="f">
+    <h3>ترجیح کارت گرافیک<small>GPU preference</small></h3>
+    <div>
+      <p>همان تنظیم Settings ویندوز (Display، Graphics) برای فایل exe آن بازی: Let Windows decide، Power saving یا High performance. با High performance بازی روی کارت گرافیک قوی‌تر اجرا می‌شود.</p>
+      <p class="tip"><b>توجه:</b> این گزینه بیشتر برای لپ‌تاپ‌های دو کارت گرافیکی مهم است. بعد از تغییر، بازی را دوباره اجرا کن.</p>
+    </div>
+  </article>
+
+  <article class="f">
+    <h3>غیرفعال‌کردن Fullscreen Optimizations<small>Compatibility flag</small></h3>
+    <div>
+      <p>تنظیم سازگاری ویندوز را فقط برای exe همین بازی اعمال می‌کند. در بعضی بازی‌ها روی تأخیر ورودی و پایداری فریم اثر دارد. تنظیمات دیگری که ویندوز برای آن فایل ذخیره کرده دست‌نمی‌خورد و با برداشتن تیک یا حذف بازی، به حالت پیش‌فرض برمی‌گردد.</p>
+    </div>
+  </article>
+
+  <article class="f">
+    <h3>دیفرگ بازی<small>Defrag</small></h3>
+    <div>
+      <p>فایل‌های بازی را روی دیسک به‌هم‌پیوسته می‌کند تا لود سریع‌تر شود. فقط جای فایل‌ها روی دیسک عوض می‌شود و محتوای آن‌ها تغییر نمی‌کند.</p>
+      <p>اگر درایو SSD باشد، دیفرگ انجام نمی‌شود (فایده‌ای ندارد و عمر SSD را کم می‌کند) و فقط پیشنهاد TRIM می‌دهد. اگر درایو HDD باشد و فایل <code>contig64.exe</code> در پوشه‌ی tools باشد، فقط پوشه‌ی همان بازی دیفرگ می‌شود؛ وگرنه ابزار خود ویندوز کل درایو را دیفرگ می‌کند که ممکن است ساعت‌ها طول بکشد. قبل از شروع تأیید می‌گیرد.</p>
+      <p class="tip"><b>شرط‌ها:</b> اجرا با Administrator، بسته‌بودن بازی و درایو NTFS.</p>
+    </div>
+  </article>
+</section>
+
+<section class="group" id="tools">
+  <h2>ابزارها</h2>
+  <p>صفحه‌ی Tools.</p>
+
+  <article class="f">
+    <h3>MSI Utility v3<small>MSI mode tool</small></h3>
+    <div>
+      <p>فایل برنامه را داخل پوشه‌ی tools کنار Nex Booster بگذار (یا با Browse انتخاب کن) و با دکمه‌ی Launch باز کن. برنامه با تأیید UAC و به‌صورت دستی اجرا می‌شود؛ Nex Booster خودش چیزی را در آن تغییر نمی‌دهد.</p>
+      <p class="tip"><b>هشدار:</b> فقط روی دستگاه‌هایی تغییر بده که می‌شناسی و قبلش یک Restore Point بساز. MSI Utility همراه Nex Booster نیست و باید جداگانه تهیه شود.</p>
+    </div>
+  </article>
+
+  <article class="f">
+    <h3>ابزار درایو<small>Drive tools</small></h3>
+    <div>
+      <p>یک درایو انتخاب می‌کنی. Analyze وضعیت آن را می‌سنجد. Optimize با ابزار خود ویندوز روی SSD دستور TRIM و روی HDD یکپارچه‌سازی را اجرا می‌کند. قبل از Optimize تأیید می‌گیرد و به Administrator نیاز دارد.</p>
+    </div>
+  </article>
+</section>
+
+<section class="group" id="notes">
+  <h2>نکات مهم</h2>
+
+  <article class="f">
+    <h3>پنل Activity<small>Log</small></h3>
+    <div>
+      <p>نتیجه‌ی هر عملیات (چه موفق، چه ناموفق) با ساعت در پنل پایین پنجره نوشته می‌شود. می‌توانی آن را جمع کنی یا پاکش کنی.</p>
+    </div>
+  </article>
+
+  <article class="f">
+    <h3>حالت Administrator<small>Admin mode</small></h3>
+    <div>
+      <p>تغییر Power Plan، DNS و تنظیمات شبکه، دیفرگ و Optimize درایو به Administrator نیاز دارند. اگر برنامه بدون آن باز شود، در سایدبار «Limited mode» می‌بینی و با دکمه‌ی Restart as admin می‌توانی دوباره با دسترسی کامل بازش کنی.</p>
+    </div>
+  </article>
+
+  <article class="f">
+    <h3>بازگردانی همه‌چیز<small>Everything is reversible</small></h3>
+    <div>
+      <p>هر تنظیمی که برنامه عوض می‌کند (Power Plan، DNS، شبکه، اولویت‌ها، تنظیمات هر بازی) دکمه‌ی بازگردانی دارد و مقدار اصلی قبل از تغییر ذخیره می‌شود.</p>
+    </div>
+  </article>
+</section>
+
+<div class="end">
+  <h2>آماده‌ای؟</h2>
+  <p>فایل برنامه داخل کانال بله است.</p>
+  <a class="btn" href="https://ble.ir/join/4Z3wCiFcFF" rel="noopener">ورود و نصب از بله</a>
+</div>
+
+</div>
+</body>
+</html>
